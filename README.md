@@ -13,9 +13,9 @@ This project is a responsive single-page website created for the Institute of Di
 
 ## Technologies Used
 
-- HTML5
-- CSS3 (Flexbox)
-- Vanilla JavaScript (ES6)
+- HTML
+- CSS
+- JavaScript
 
 ## Live Demo:
 
